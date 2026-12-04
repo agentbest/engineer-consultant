@@ -317,6 +317,19 @@
   .abwhy b{display:block;font-weight:800;font-size:1.02rem;line-height:1.55;color:var(--ink)}
   .abwhy p{margin:6px 0 0;font-size:.94rem;line-height:1.8;color:var(--ink-soft)}
 </style>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 <header class="nav">
@@ -369,6 +382,7 @@
         </div>
       </div>
     </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="顧客と技術課題を話し合うエンジニア" fetchpriority="high" decoding="async">
   </section>
 
   <!-- PROBLEM (light) -->
@@ -406,6 +420,7 @@
       </div>
       <p class="trans-note rv">特別な資格は要りません。<b>あなたが現場で当たり前にやってきたことが、そのままコンサルの強みになります。</b></p>
     </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="システム設計上の選択肢をホワイトボードで説明する様子" loading="lazy" decoding="async">
   </section>
 
   <!-- WHY -->
@@ -422,6 +437,7 @@
         <div class="card rv"><div class="ic">⤢</div><h3>キャリアの選択肢が広がる</h3><p>コンサルで培う課題解決や提案の力は、その後どんな道にも効きます。事業会社のマネージャー、PdM、起業——次の可能性が一気に増えます。</p></div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="エンジニアと事業担当者が提案書を確認する様子" loading="lazy" decoding="async">
   </section>
 
   <!-- REASSURANCE -->
